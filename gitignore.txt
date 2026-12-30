@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.vscode/
+flights_sample_3m.csv (1).zip
